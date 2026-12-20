@@ -1,0 +1,9 @@
+# Si pubblicano solo installatore, pacchetto, guida e immagini (lista bianca).
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/Installa_Ruote_GTX.bat
+!/immagini/
+# pacchetto: solo quello della versione attuale (aggiunto con git add -f)
