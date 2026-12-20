@@ -8,7 +8,8 @@
 profili GT2 2 mm, GT2 3 mm, HTD 5M, GTX o personalizzato; ruote dentate o lisce con flange, mozzo,
 grani, sede per cuscinetto e fori di alleggerimento; cinghie chiuse su 2-4 ruote (anche sul
 dorso), cinghie in commercio, anelli da stampare in TPU e cingoli con battistrada. Tutto in una
-finestra con le schede **Ruota** e **Cinghia** e i pulsanti **Anteprima**, **OK** e **Annulla**.
+finestra con le schede **Ruota** e **Cinghia** e i pulsanti **Anteprima**, **OK** e **Annulla**,
+con **aggiornamento automatico** da GitHub.
 
 Autore: Nervino666 · Licenza: [Apache 2.0](LICENSE) · Compatibile con **Rhino 8 e 9** per Windows.
 Esiste anche la versione per SolidCraft: [RuoteGTX-SolidCraft](https://github.com/Nervino666/RuoteGTX-SolidCraft).
@@ -69,11 +70,26 @@ indicando la cartella `System` di Rhino:
 Installa_Ruote_GTX.bat "D:\Programmi\Rhino 8\System"
 ```
 
-### Aggiornare
+### Aggiornamento online
 
-Scarica la nuova versione dalla pagina **[Releases](../../releases)** e ripeti l'installazione con
-il file `.bat`: la versione precedente viene rimossa da sola. Se aggiorni con Rhino aperto, il menu
-nuovo compare dopo aver chiuso e riaperto Rhino.
+Dalla versione 1.24.0 Ruote GTX ti **avvisa quando c'è una nuova versione**:
+
+- **Controllo automatico:** una volta al giorno, all'avvio del comando, Ruote GTX controlla se qui
+  è stata pubblicata una versione più recente. Se c'è, compare un avviso "nuovo aggiornamento" che
+  chiede se installarla. Senza connessione il controllo viene saltato in silenzio.
+- **Controllo manuale:** il pulsante **Aggiorna** nella finestra di Ruote GTX fa lo stesso
+  controllo subito.
+
+Se accetti, Ruote GTX scarica il pacchetto `.yak` dell'ultima release, lo installa con Yak e riapre
+la finestra con la nuova versione, senza chiudere Rhino. Il controllo legge solo la pagina pubblica
+delle release di questo progetto (`api.github.com/repos/Nervino666/RuoteGTX-Rhinoceros/releases/latest`)
+e non invia dati personali.
+
+Se hai la 1.23.0 o una versione precedente, installa una volta la nuova versione con il file
+`.bat`: da lì in poi si aggiorna da sola. Se l'aggiornamento online non riesce, scarica la nuova
+versione dalla pagina **[Releases](../../releases)** e ripeti l'installazione con il `.bat`: la
+versione precedente viene rimossa da sola. Se aggiorni con Rhino aperto, il menu nuovo compare dopo
+aver chiuso e riaperto Rhino.
 
 ### Disinstallare
 
@@ -97,6 +113,7 @@ La finestra ha due schede, **Ruota** e **Cinghia**, e i pulsanti:
 | **OK** | Crea il pezzo definitivo e chiude la finestra (si annulla con un Ctrl+Z). |
 | **Annulla** | Chiude senza creare niente. |
 | **Info** e **Manuale** | Versione, licenza e il manuale completo nel browser. |
+| **Aggiorna** | Controlla subito se su GitHub c'è una versione nuova e, se vuoi, la installa. |
 
 ### Scheda Ruota
 
